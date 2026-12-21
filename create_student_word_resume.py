@@ -313,7 +313,7 @@ def generate_student_docx():
 
     # Waani
     add_tab_heading(
-        left_runs=[("Waani – Conversational Voice AI Platform", True, False, COLOR_CARBON)],
+        left_runs=[("Waani – Conversational Voice AI Platform (Stealth Mode)", True, False, COLOR_CARBON)],
         right_runs=[("Chennai, India", False, False, COLOR_SLATE)],
         before=2.8, after=0.5
     )
@@ -323,9 +323,10 @@ def generate_student_docx():
         before=0.0, after=1.2
     )
     add_bullet_item([
-        ("Architected an ultra-low-latency duplex voice pipeline orchestrating telephony protocols, streaming STT (Sarvam AI), and LLM token inference, achieving ", False),
-        ("<800ms p95 voice-to-voice turn-around time", True),
-        (" across 5,000+ concurrent voice sessions.", False)
+        ("Startup in Stealth Mode: ", True),
+        ("Building a conversational voice AI product privately before public launch; architected a duplex pipeline (telephony, Sarvam AI STT, LLM inference) achieving ", False),
+        ("<800ms p95 voice-to-voice latency", True),
+        (".", False)
     ])
     add_bullet_item([
         ("Engineered conversational state machines and dynamic intent branching for automated lead qualification, instrumenting Prometheus metrics and Grafana dashboards to track streaming audio packet jitter and queue depth.", False)
@@ -341,19 +342,19 @@ def generate_student_docx():
         before=3.0, after=0.5
     )
     add_tab_heading(
-        left_runs=[("Founder & Builder", False, True, COLOR_CARBON)],
-        right_runs=[("2025 – 2026", False, False, COLOR_SLATE)],
+        left_runs=[("Founder & Product Engineer", False, True, COLOR_CARBON)],
+        right_runs=[("2025 – Present", False, False, COLOR_SLATE)],
         before=0.0, after=1.2
     )
     add_bullet_item([
-        ("Founded and architected an Instagram automation SaaS using Next.js, TypeScript, and BullMQ worker queues, leading product development, branding, subscription models, and GTM execution (continuing at ", False),
-        ("link", "https://replyy.in", "replyy.in", True),
-        (").", False)
+        ("Built and launched an Instagram automation SaaS platform attracting ", False),
+        ("3,000+ users", True),
+        (", leading end-to-end frontend, backend (Next.js, BullMQ, Redis Lua), automation workflows, and deployment.", False)
     ])
     add_bullet_item([
-        ("Scaled platform acquisition to ", False),
-        ("3,000+ users", True),
-        (", implementing token-bucket rate limiting via atomic Redis Lua scripts to eliminate race conditions and guarantee zero 429 quota violations against Meta Graph API limits.", False)
+        ("Completed initial product launch and early user traction; currently rebuilding and relaunching the platform with improved infrastructure under a new domain (", False),
+        ("link", "https://replyy.in", "replyy.in", True),
+        (").", False)
     ])
 
     # ==================== TECHNICAL SKILLS & CERTIFICATIONS ====================

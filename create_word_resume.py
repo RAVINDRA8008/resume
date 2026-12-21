@@ -209,7 +209,7 @@ def create_resume():
 
     # Waani
     add_tab_heading(
-        left_runs=[("Waani – Conversational Voice AI Platform", True, False, COLOR_CARBON)],
+        left_runs=[("Waani – Conversational Voice AI Platform (Stealth Mode)", True, False, COLOR_CARBON)],
         right_runs=[("Chennai, India", False, False, COLOR_SLATE)],
         before=2.8, after=0.5
     )
@@ -219,9 +219,10 @@ def create_resume():
         before=0.0, after=1.5
     )
     add_bullet_item([
-        ("Architected an ultra-low-latency duplex voice pipeline orchestrating telephony protocols, streaming STT (Sarvam AI), and LLM token inference, achieving ", False),
-        ("<800ms p95 voice-to-voice turn-around time", True),
-        (" across 5,000+ concurrent voice sessions.", False)
+        ("Startup in Stealth Mode: ", True),
+        ("Building a conversational voice AI product privately before public launch; architected a duplex pipeline (telephony, Sarvam AI STT, LLM inference) achieving ", False),
+        ("<800ms p95 voice-to-voice latency", True),
+        (".", False)
     ])
     add_bullet_item([
         ("Engineered conversational state machines and dynamic intent branching for automated lead qualification, instrumenting Prometheus metrics and Grafana dashboards to track streaming audio packet jitter and queue depth.", False)
@@ -237,22 +238,22 @@ def create_resume():
         before=3.2, after=0.5
     )
     add_tab_heading(
-        left_runs=[("Founder & Builder", False, True, COLOR_CARBON)],
-        right_runs=[("2025 – 2026", False, False, COLOR_SLATE)],
+        left_runs=[("Founder & Product Engineer", False, True, COLOR_CARBON)],
+        right_runs=[("2025 – Present", False, False, COLOR_SLATE)],
         before=0.0, after=1.5
     )
     add_bullet_item([
-        ("Founded and architected an Instagram automation SaaS using Next.js, TypeScript, and BullMQ worker queues to streamline audience engagement workflows and absorb bursts of 10k+ concurrent webhook events.", False)
-    ])
-    add_bullet_item([
-        ("Led product development, platform architecture, branding, subscription billing models, and go-to-market execution, continuing the product under new brand infrastructure at ", False),
-        ("link", "https://replyy.in", "replyy.in", True),
-        (".", False)
-    ])
-    add_bullet_item([
-        ("Scaled platform acquisition to ", False),
+        ("Built and launched an Instagram automation SaaS platform, attracting ", False),
         ("3,000+ users", True),
-        (", implementing token-bucket rate limiting via atomic Redis Lua scripts to eliminate race conditions and guarantee zero 429 quota violations against Meta Graph API limits.", False)
+        (" and acquiring early traction while guaranteeing zero 429 quota violations via atomic Redis Lua rate limiting.", False)
+    ])
+    add_bullet_item([
+        ("Led end-to-end product development across Next.js/TypeScript frontend, BullMQ backend architecture, automation workflows, and production deployment.", False)
+    ])
+    add_bullet_item([
+        ("Successfully completed initial product launch; currently rebuilding and relaunching the platform under a new domain (", False),
+        ("link", "https://replyy.in", "replyy.in", True),
+        (") with improved distributed infrastructure.", False)
     ])
 
     # ==================== TECHNICAL PROJECTS & RESEARCH ====================
