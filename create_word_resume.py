@@ -245,7 +245,7 @@ def create_resume():
     add_bullet_item([
         ("Built and launched an Instagram automation SaaS platform, attracting ", False),
         ("3,000+ users", True),
-        (" and establishing early product traction while guaranteeing zero 429 quota violations via atomic Redis Lua rate limiting.", False)
+        (" and establishing early product traction.", False)
     ])
     add_bullet_item([
         ("Led end-to-end product development across Next.js, TypeScript, Redis, BullMQ, automation workflows, and production deployment.", False)
@@ -253,7 +253,7 @@ def create_resume():
     add_bullet_item([
         ("Successfully launched the initial platform; currently rebuilding and relaunching the product under its new brand, ", False),
         ("link", "https://replyy.in", "Replyy (replyy.in)", True),
-        (", with improved distributed infrastructure.", False)
+        (", with improved infrastructure.", False)
     ])
 
     # ==================== TECHNICAL PROJECTS & RESEARCH ====================
