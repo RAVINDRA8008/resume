@@ -233,7 +233,7 @@ def create_resume():
 
     # LynkZen
     add_tab_heading(
-        left_runs=[("link", "https://replyy.in", "LynkZen – Instagram DM Automation SaaS (replyy.in)", True, False)],
+        left_runs=[("link", "https://replyy.in", "LynkZen (Rebranding as Replyy) – Instagram DM Automation SaaS", True, False)],
         right_runs=[("India", False, False, COLOR_SLATE)],
         before=3.2, after=0.5
     )
@@ -245,15 +245,15 @@ def create_resume():
     add_bullet_item([
         ("Built and launched an Instagram automation SaaS platform, attracting ", False),
         ("3,000+ users", True),
-        (" and acquiring early traction while guaranteeing zero 429 quota violations via atomic Redis Lua rate limiting.", False)
+        (" and establishing early product traction while guaranteeing zero 429 quota violations via atomic Redis Lua rate limiting.", False)
     ])
     add_bullet_item([
-        ("Led end-to-end product development across Next.js/TypeScript frontend, BullMQ backend architecture, automation workflows, and production deployment.", False)
+        ("Led end-to-end product development across Next.js, TypeScript, Redis, BullMQ, automation workflows, and production deployment.", False)
     ])
     add_bullet_item([
-        ("Successfully completed initial product launch; currently rebuilding and relaunching the platform under a new domain (", False),
-        ("link", "https://replyy.in", "replyy.in", True),
-        (") with improved distributed infrastructure.", False)
+        ("Successfully launched the initial platform; currently rebuilding and relaunching the product under its new brand, ", False),
+        ("link", "https://replyy.in", "Replyy (replyy.in)", True),
+        (", with improved distributed infrastructure.", False)
     ])
 
     # ==================== TECHNICAL PROJECTS & RESEARCH ====================

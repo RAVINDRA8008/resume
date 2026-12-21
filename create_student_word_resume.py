@@ -337,7 +337,7 @@ def generate_student_docx():
 
     # LynkZen
     add_tab_heading(
-        left_runs=[("link", "https://replyy.in", "LynkZen – Instagram DM Automation SaaS (replyy.in)", True, False)],
+        left_runs=[("link", "https://replyy.in", "LynkZen (Rebranding as Replyy) – Instagram DM Automation SaaS", True, False)],
         right_runs=[("India", False, False, COLOR_SLATE)],
         before=3.0, after=0.5
     )
@@ -347,14 +347,14 @@ def generate_student_docx():
         before=0.0, after=1.2
     )
     add_bullet_item([
-        ("Built and launched an Instagram automation SaaS platform attracting ", False),
+        ("Built and launched an Instagram automation SaaS platform, attracting ", False),
         ("3,000+ users", True),
-        (", leading end-to-end frontend, backend (Next.js, BullMQ, Redis Lua), automation workflows, and deployment.", False)
+        (", leading end-to-end development across Next.js, TypeScript, Redis, BullMQ, automation workflows, and deployment.", False)
     ])
     add_bullet_item([
-        ("Completed initial product launch and early user traction; currently rebuilding and relaunching the platform with improved infrastructure under a new domain (", False),
-        ("link", "https://replyy.in", "replyy.in", True),
-        (").", False)
+        ("Successfully launched the initial platform; currently rebuilding and relaunching the product under its new brand, ", False),
+        ("link", "https://replyy.in", "Replyy (replyy.in)", True),
+        (", with improved infrastructure.", False)
     ])
 
     # ==================== TECHNICAL SKILLS & CERTIFICATIONS ====================

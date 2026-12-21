@@ -16,13 +16,13 @@ July 2026 – Present
 • Startup in Stealth Mode: Building a conversational voice AI product privately before public launch; architected a duplex pipeline (telephony, Sarvam AI STT, LLM inference) achieving <800ms p95 voice-to-voice latency.
 • Engineered conversational state machines and dynamic intent branching for automated lead qualification, instrumenting Prometheus metrics and Grafana dashboards to track streaming audio packet jitter and queue depth.
 • Built an asynchronous dual-channel audio ring buffer with edge Voice Activity Detection (VAD) over WebSockets, implementing atomic cancellation tokens to flush in-flight TTS buffers on instant user barge-in.
-LynkZen – Instagram DM Automation SaaS (replyy.in)
+LynkZen (Rebranding as Replyy) – Instagram DM Automation SaaS
 India
 Founder & Product Engineer
 2025 – Present
-• Built and launched an Instagram automation SaaS platform, attracting 3,000+ users and acquiring early traction while guaranteeing zero 429 quota violations via atomic Redis Lua rate limiting.
-• Led end-to-end product development across Next.js/TypeScript frontend, BullMQ backend architecture, automation workflows, and production deployment.
-• Successfully completed initial product launch; currently rebuilding and relaunching the platform under a new domain (replyy.in) with improved distributed infrastructure.
+• Built and launched an Instagram automation SaaS platform, attracting 3,000+ users and establishing early product traction while guaranteeing zero 429 quota violations via atomic Redis Lua rate limiting.
+• Led end-to-end product development across Next.js, TypeScript, Redis, BullMQ, automation workflows, and production deployment.
+• Successfully launched the initial platform; currently rebuilding and relaunching the product under its new brand, Replyy (replyy.in), with improved distributed infrastructure.
 Technical Projects & Research
 AMERS: Multimodal Emotion Recognition System
 • PyTorch, Signal Processing
