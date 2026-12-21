@@ -7,7 +7,7 @@ Chennai, India
 linkedin.com/in/ravindrachowdary
 • github.com/RAVINDRA8008
 • huggingface.co/r5avindra
-• lynkzen.in
+• replyy.in
 Professional Experience
 Waani – Conversational Voice AI Platform
 Chennai, India
@@ -19,16 +19,13 @@ inference, achieving <800ms p95 voice-to-voice turn-around time across 5,000+ co
 metrics and Grafana dashboards to track streaming audio packet jitter and queue depth.
 • Built an asynchronous dual-channel audio ring buffer with edge Voice Activity Detection (VAD) over WebSockets, implementing atomic
 cancellation tokens to flush in-flight TTS buffers on instant user barge-in.
-LynkZen – Instagram DM Automation SaaS
-Chennai, India
-Founder & Lead Engineer
-April 2026 – June 2026
-• Built and launched an event-driven Instagram automation engine using Next.js, TypeScript, and Tailwind CSS, decoupling webhook
-ingest via BullMQ asynchronous worker queues to absorb bursts of 10k+ concurrent webhook events.
-• Developed an interactive node-based visual workflow builder allowing creators to configure multi-step conditional messaging funnels
-and automated response paths without writing code.
-• Scaled platform to 3,000 active beta signups for closed testing, implementing token-bucket rate limiting via atomic Redis Lua scripts
-to eliminate race conditions and guarantee zero 429 quota violations against Meta Graph API limits.
+LynkZen – Instagram DM Automation SaaS (replyy.in)
+India
+Founder & Builder
+2025 – 2026
+• Founded and architected an Instagram automation SaaS using Next.js, TypeScript, and BullMQ worker queues to streamline audience engagement workflows and absorb bursts of 10k+ concurrent webhook events.
+• Led product development, platform architecture, branding, subscription billing models, and go-to-market execution, continuing the product under new brand infrastructure at replyy.in.
+• Scaled platform acquisition to 3,000+ users, implementing token-bucket rate limiting via atomic Redis Lua scripts to eliminate race conditions and guarantee zero 429 quota violations against Meta Graph API limits.
 Technical Projects & Research
 AMERS: Multimodal Emotion Recognition System
 • PyTorch, Signal Processing

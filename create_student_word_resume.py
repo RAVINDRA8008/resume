@@ -205,7 +205,7 @@ def generate_student_docx():
     r.font.name = "Arial"
     r.font.size = Pt(8.8)
     r.font.color.rgb = COLOR_SLATE
-    add_hyperlink(p_c2, "https://lynkzen.in", "lynkzen.in", color=HEX_SLATE, size_pt=8.8)
+    add_hyperlink(p_c2, "https://replyy.in", "replyy.in", color=HEX_SLATE, size_pt=8.8)
 
     # ==================== EDUCATION (TOP) ====================
     add_section_header("Education")
@@ -336,21 +336,23 @@ def generate_student_docx():
 
     # LynkZen
     add_tab_heading(
-        left_runs=[("link", "https://lynkzen.in", "LynkZen – Instagram DM Automation SaaS", True, False)],
-        right_runs=[("Chennai, India", False, False, COLOR_SLATE)],
+        left_runs=[("link", "https://replyy.in", "LynkZen – Instagram DM Automation SaaS (replyy.in)", True, False)],
+        right_runs=[("India", False, False, COLOR_SLATE)],
         before=3.0, after=0.5
     )
     add_tab_heading(
-        left_runs=[("Founder & Lead Engineer", False, True, COLOR_CARBON)],
-        right_runs=[("April 2026 – June 2026", False, False, COLOR_SLATE)],
+        left_runs=[("Founder & Builder", False, True, COLOR_CARBON)],
+        right_runs=[("2025 – 2026", False, False, COLOR_SLATE)],
         before=0.0, after=1.2
     )
     add_bullet_item([
-        ("Built and launched an event-driven Instagram automation engine using Next.js, TypeScript, and Tailwind CSS, decoupling webhook ingest via BullMQ asynchronous worker queues to absorb bursts of 10k+ concurrent webhook events.", False)
+        ("Founded and architected an Instagram automation SaaS using Next.js, TypeScript, and BullMQ worker queues, leading product development, branding, subscription models, and GTM execution (continuing at ", False),
+        ("link", "https://replyy.in", "replyy.in", True),
+        (").", False)
     ])
     add_bullet_item([
-        ("Scaled platform to ", False),
-        ("3,000 active beta signups for closed testing", True),
+        ("Scaled platform acquisition to ", False),
+        ("3,000+ users", True),
         (", implementing token-bucket rate limiting via atomic Redis Lua scripts to eliminate race conditions and guarantee zero 429 quota violations against Meta Graph API limits.", False)
     ])
 
